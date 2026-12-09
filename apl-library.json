@@ -1,20 +1,20 @@
 {
-  "name": "fourmllab",
-  "package": "fourmllab",
-  "version": "1.0.0",
-  "title": "مكتبة fourmllab — مكتبة fourmllab للغة APL للغة APL",
-  "description": "مكتبة fourmllab للغة APL. كلمات عربية للغة APL تلف حزمة fourmllab.",
-  "entry": "fourmllab_funcs.py",
-  "license": "PSF-2.0",
-  "python": ">=3.9",
-  "requires": [
-    "fourmllab"
-  ],
-  "libraries": [],
-  "keywords": [
-    "apl",
-    "arabic",
-    "fourmllab"
-  ],
-  "homepage": "https://github.com/AmmarBasha2011/apl-fourmllab"
+ "name": "fourmllab",
+ "package": "fourmllab",
+ "version": "1.0.0",
+ "title": "مكتبة fourmllab للغة APL",
+ "description": "مكتبة fourmllab للغة APL. كلمات عربية للغة APL تلف حزمة fourmllab.",
+ "entry": "fourmllab_funcs.py",
+ "license": "PSF-2.0",
+ "python": ">=3.9",
+ "requires": [
+  "fourmllab"
+ ],
+ "libraries": [],
+ "keywords": [
+  "apl",
+  "arabic",
+  "fourmllab"
+ ],
+ "homepage": "https://github.com/AmmarBasha2011/apl-fourmllab"
 }
