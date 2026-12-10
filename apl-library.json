@@ -3,7 +3,7 @@
  "package": "fourmllab",
  "version": "1.0.0",
  "title": "مكتبة fourmllab للغة APL",
- "description": "مكتبة fourmllab للغة APL. كلمات عربية للغة APL تلف حزمة fourmllab.",
+ "description": "تنفيذ بسيط لشبكة عصبية بأسماء عربية: التدريب والانتشار العكسي.",
  "entry": "fourmllab_funcs.py",
  "license": "PSF-2.0",
  "python": ">=3.9",
