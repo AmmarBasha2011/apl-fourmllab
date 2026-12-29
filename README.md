@@ -1,3 +1,5 @@
+Last updated: 2026-12-08
+
 # مكتبة fourmllab للغة APL
 
 مكتبة fourmllab للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `fourmllab`.
